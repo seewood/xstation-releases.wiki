@@ -1,5 +1,3 @@
-<img src="https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-7/pu7_01.png" width=70% height=70%>
-
 ## The PU-7 mainboards can be found in:
 
 * Japanese release consoles SCPH-1000 and SCPH-3000
@@ -7,9 +5,7 @@
 ### You have to disassemble the Playstation 1 completely to get to the mainboard. PLEASE REMOVE ALL CABLES FROM THE POWER SUPPLY. MAKE SURE THAT THE POWER CORD IS DISCONNECTED!
 ## 1. Search for a 100 pin IC is labeled CXD2516Q. You will find it in the upper left corner. See picture below
 
-<a href="https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-7/pu7_01.png" target="_blank">[https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-7/pu7_01.png]</a>
-
-[<img src="http://www.google.com.au/images/nav_logo7.png">](http://google.com.au/)
+<img src="https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-7/pu7_01.png" width=70% height=70%>
 
 ### (Remember the purple area as well. We will get to it later in this guide. For now we'll focus on the red area.)
 
