@@ -7,11 +7,7 @@
 ### You have to disassemble the Playstation 1 completely to get to the mainboard. PLEASE REMOVE ALL CABLES FROM THE POWER SUPPLY. MAKE SURE THAT THE POWER CORD IS DISCONNECTED!
 ## 1. Search for a 100 pin IC is labeled CXD2516Q. You will find it in the upper left corner. See picture below
 
-<a href="https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-7/pu7_01.png" target="_blank">[Hello, world!](https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-7/pu7_01.png)</a>
-
-<a href="https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-7/pu7_01.png">
- <img src="[dein bild](https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-7/pu7_01.png)">
-</a>
+<a href="https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-7/pu7_01.png" target="_blank">[https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-7/pu7_01.png]</a>
 
 [<img src="http://www.google.com.au/images/nav_logo7.png">](http://google.com.au/)
 
