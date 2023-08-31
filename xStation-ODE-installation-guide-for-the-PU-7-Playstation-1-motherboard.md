@@ -7,8 +7,6 @@
 
 <img src="https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-7/pu7_01.png" width=70% height=70%>
 
-[go](https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-7/pu7_01.png){:target="_blank" rel="noopener"}
-
 ### (Remember the purple area as well. We will get to it later in this guide. For now we'll focus on the red area.)
 
 ## 2. Find the chip labeled CXD2516Q as shown in the picture. Please make sure it has this name on it, otherwise this guide does not apply. It needs to have the following pins lifted:
